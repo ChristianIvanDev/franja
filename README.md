@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" width="72" height="72" alt="">
+
 # Franja
 
 **Encuentra la hora en la que todo tu equipo coincide.**
